@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juegos | Wiki de Skylanders</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body id="inicio">
+
+  <header id="cabecera" class="cabecera">
+    <div class="contenedor cabecera_interior">
+      <a class="marca" href="index.html">
+        <span class="marca_portal" aria-hidden="true"></span>
+        <span>Skylanders Wiki</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav_lista">
+          <li><a class="nav_enlace" href="index.html">Portada</a></li>
+          <li><a class="nav_enlace" href="catalogo.html">Catálogo</a></li>
+          <li><a class="nav_enlace" href="elementos.html">Elementos</a></li>
+          <li><a class="nav_enlace nav_enlace-activo" href="juegos.html" aria-current="page">Juegos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="principal">
+    <div class="contenedor">
+      <section class="seccion" aria-labelledby="titulo-saga">
+        <div class="seccion_cabecera">
+          <h1 id="titulo-saga" class="seccion_titulo">Saga principal de Skylanders</h1>
+          <p>Las seis entregas principales que revolucionaron el género Toys-to-Life entre 2011 y 2016.</p>
+        </div>
+
+        <div class="rejilla-juegos">
+          <article class="juego-card">
+            <span class="juego-card_anio">2011 · Base Verde</span>
+            <h2>Spyro's Adventure</h2>
+            <p class="juego-card_texto">
+              El origen de todo. Presentó los 8 elementos clásicos y 32 Skylanders iniciales compatibles con el primer Portal de Poder.
+            </p>
+          </article>
+
+          <article class="juego-card">
+            <span class="juego-card_anio">2012 · Base Naranja</span>
+            <h2>Skylanders: Giants</h2>
+            <p class="juego-card_texto">
+              Introdujo a los Gigantes, figuras de doble tamaño con partes luminosas capaces de levantar islas enteras y abrir muros.
+            </p>
+          </article>
+
+          <article class="juego-card">
+            <span class="juego-card_anio">2013 · Base Azul</span>
+            <h2>Skylanders: SWAP Force</h2>
+            <p class="juego-card_texto">
+              Añadió la mecánica de salto y 16 figuras magnéticas intercambiables que permitían combinar mitad superior e inferior.
+            </p>
+          </article>
+
+          <article class="juego-card">
+            <span class="juego-card_anio">2014 · Base Roja</span>
+            <h2>Skylanders: Trap Team</h2>
+            <p class="juego-card_texto">
+              Incorporó las Trampas de cristal para capturar villanos de Skylands y sumó los elementos Luz y Oscuridad.
+            </p>
+          </article>
+
+          <article class="juego-card">
+            <span class="juego-card_anio">2015 · Motores</span>
+            <h2>Skylanders: SuperChargers</h2>
+            <p class="juego-card_texto">
+              Apostó por vehículos de tierra, mar y aire que potenciaban a los héroes al emparejarlos con su mismo elemento.
+            </p>
+          </article>
+
+          <article class="juego-card">
+            <span class="juego-card_anio">2016 · Cristales</span>
+            <h2>Skylanders: Imaginators</h2>
+            <p class="juego-card_texto">
+              Permitió crear Skylanders propios mediante Cristales de Creación bajo el entrenamiento de los poderosos Senseis.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="titulo-formulario">
+        <div class="seccion_cabecera">
+          <h2 id="titulo-formulario" class="seccion_titulo">Sugerir un Skylander para la Wiki</h2>
+          <p>¿Falta tu personaje favorito en el catálogo? Envíanos su ficha para añadirla en la próxima actualización.</p>
+        </div>
+
+        <form class="formulario" action="#sugerencia-enviada" method="get">
+          <div class="formulario_campo">
+            <label class="formulario_etiqueta" for="nombre-skylander">Nombre del Skylander</label>
+            <input class="formulario_control" type="text" id="nombre-skylander" name="nombre" placeholder="Ej. Trigger Happy" required>
+          </div>
+
+          <div class="formulario_campo">
+            <label class="formulario_etiqueta" for="elemento-skylander">Elemento</label>
+            <select class="formulario_control" id="elemento-skylander" name="elemento" required>
+              <option value="">Selecciona un elemento...</option>
+              <option value="magia">Magia</option>
+              <option value="fuego">Fuego</option>
+              <option value="agua">Agua</option>
+              <option value="vida">Vida</option>
+              <option value="tecnologia">Tecnología</option>
+              <option value="tierra">Tierra</option>
+              <option value="muertos">Muertos</option>
+              <option value="aire">Aire</option>
+              <option value="luz">Luz</option>
+              <option value="oscuridad">Oscuridad</option>
+            </select>
+          </div>
+
+          <div class="formulario_campo">
+            <label class="formulario_etiqueta" for="correo-contacto">Tu correo electrónico</label>
+            <input class="formulario_control" type="email" id="correo-contacto" name="correo" placeholder="maestro@skylands.es" required>
+          </div>
+
+          <div class="formulario_campo">
+            <label class="formulario_etiqueta" for="nota-skylander">Frase célebre o curiosidad</label>
+            <textarea class="formulario_control" id="nota-skylander" name="nota" rows="3" placeholder="Escribe su lema o habilidad principal..."></textarea>
+          </div>
+
+          <label class="formulario_check">
+            <input type="checkbox" name="acepto" required>
+            <span>Confirmo que la información corresponde a la saga oficial de Skylanders.</span>
+          </label>
+
+          <button class="boton" type="submit">Enviar sugerencia</button>
+
+          <p id="sugerencia-enviada" class="formulario_confirmacion">
+            ¡Sugerencia registrada correctamente! Gracias por colaborar con la Wiki de Skylanders.
+          </p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie_interior">
+      <p>Wiki de Skylanders, Isaac Lozano Lorente 2ºDAW</p>
+      <ul class="pie_enlaces">
+        <li><a href="index.html">Portada</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="elementos.html">Elementos</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

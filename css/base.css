@@ -1,0 +1,203 @@
+:root {
+
+  --color-fondo: #0f1219;
+  --color-superficie: #171c28;
+  --color-superficie-alt: #1f2636;
+  --color-borde: #2d374d;
+
+  --color-texto: #e8ecf4;
+  --color-texto-suave: #a6b2c9;
+
+  --color-acento: #eab308;
+  --color-acento-hover: #facc15;
+  --color-enlace: #60a5fa;
+  --color-enlace-visitado: #93c5fd;
+
+  --el-magia: #a855f7;
+  --el-fuego: #f97316;
+  --el-agua: #38bdf8;
+  --el-vida: #22c55e;
+  --el-tecnologia: #facc15;
+  --el-tierra: #d97706;
+  --el-muertos: #94a3b8;
+  --el-aire: #67e8f9;
+  --el-luz: #fde047;
+  --el-oscuridad: #818cf8;
+
+  --bg-magia: #581c87;
+  --bg-fuego: #7c2d12;
+  --bg-agua: #0c4a6e;
+  --bg-vida: #14532d;
+  --bg-tecnologia: #713f12;
+  --bg-tierra: #78350f;
+  --bg-muertos: #334155;
+  --bg-aire: #164e63;
+  --bg-luz: #713f12;
+  --bg-oscuridad: #312e81;
+
+  --fuente-titulos: "Cinzel", Georgia, serif;
+  --fuente-texto: "Inter", system-ui, -apple-system, sans-serif;
+
+  --radio-sm: 6px;
+  --radio-md: 12px;
+  --radio-lg: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-texto);
+}
+
+h1 {
+  font-size: clamp(1.85rem, 4vw, 2.75rem);
+}
+
+h2 {
+  font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+figure {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a:link {
+  color: var(--color-enlace);
+  text-decoration: none;
+  transition: color 0.2s ease-out;
+}
+
+a:visited {
+  color: var(--color-enlace-visitado);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-acento);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+a:hover {
+  color: var(--color-acento-hover);
+  text-decoration: underline;
+}
+
+a:active {
+  color: var(--color-acento);
+}
+
+::selection {
+  color: var(--color-fondo);
+  background-color: var(--color-acento);
+}
+
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.saltar-contenido {
+  position: absolute;
+  top: -120px;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  color: var(--color-fondo);
+  background-color: var(--color-acento);
+  border-radius: var(--radio-sm);
+  transition: top 0.2s ease-out;
+}
+
+.saltar-contenido:visited {
+  color: var(--color-fondo);
+}
+
+.saltar-contenido:focus {
+  top: 1rem;
+}
+
+.lista-romana {
+  list-style-type: upper-roman;
+}
+
+.lista-romana li {
+  margin-bottom: 0.5rem;
+}
+
+.lista-cuadrada {
+  padding-left: 0;
+  list-style: square inside;
+}
+
+.lista-cuadrada li {
+  margin-bottom: 0.35rem;
+  color: var(--color-texto-suave);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none;
+    transition: none;
+  }
+}
